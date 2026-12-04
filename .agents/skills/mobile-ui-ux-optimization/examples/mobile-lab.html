@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HospitalDekho | Mobile comparison lab</title>
+<style>
+:root{--ink:#172e30;--quiet:#3f5855;--surface:#fffdf8;--accent:#005e55;--line:#bdccc4;--wash:#e6f2ea;--focus:#982017;--space:1rem}
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.55 system-ui,sans-serif;color:var(--ink);background:var(--surface)}
+main{max-inline-size:70rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+h1,h2,h3,p{margin-block-start:0}
+h1{font-size:clamp(1.85rem,1.5rem + 2vw,3rem);line-height:1.12;letter-spacing:-.025em}
+h2{font-size:1.375rem;line-height:1.25}
+h3{font-size:1.125rem;line-height:1.35;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:.19em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.eyebrow{font-weight:700;color:var(--accent)}
+.intro{max-inline-size:60ch}
+.learn{padding-block:1.25rem;border-block-start:1px solid var(--line)}
+.columns{display:grid;gap:1.5rem}
+.correct,.broken{min-inline-size:0}
+.bad-scroll{overflow-x:auto;border:1px solid var(--line);background:#f5efed;padding:.75rem}
+.bad-frame{min-inline-size:28rem;font-size:.68rem;color:#515352}
+.bad-frame h3{font-size:.95rem}
+.notice{padding:.875rem 1rem;background:var(--wash);border-inline-start:.25rem solid var(--accent)}
+.money{font-variant-numeric:tabular-nums}
+.pair{border-block-end:1px solid var(--line);padding-block:1rem}
+.pair h3{margin-block-end:.45rem}
+dl{margin:0}
+dl div{display:grid;gap:.2rem;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-block-start:1px solid var(--line);padding-block:.4rem}
+dt{color:var(--quiet)}
+dd{margin:0;font-weight:650;overflow-wrap:anywhere}
+summary,.action{min-block-size:48px;cursor:pointer;padding:.65rem .85rem}
+summary{color:var(--accent);font-weight:700}
+.action{display:inline-flex;align-items:center;max-inline-size:100%;background:var(--accent);color:white;font-weight:700;border-radius:.35rem}
+.guide{margin-block-start:1.5rem;padding-block-start:1rem;border-block-start:1px solid var(--line)}
+@media(min-width:52em){.columns{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}}
+</style></head><body>
+<main>
+<header class="intro"><p class="eyebrow">HospitalDekho · component practice</p><h1>Compare the stay, then the price.</h1><p>Two sample hospital quotes look ₹6,000 apart. But they cover different stays. This lab shows how a phone layout can make the missing information clear before anyone picks a quote.</p><p><strong>Training example only.</strong> Hospitals and amounts are fictional.</p></header>
+<section class="learn" aria-label="Comparison examples"><div class="columns">
+<section class="broken" aria-labelledby="before"><h2 id="before">Before: price with no context</h2><p>The tiny desktop table forces horizontal scrolling inside this box. “Cheapest” hides the difference in stay length.</p>
+<div class="bad-scroll" tabindex="0" role="region" aria-label="Intentionally flawed example, scroll to see the rest"><div class="bad-frame">
+<h3>Quote dashboard</h3><p><strong>Cheapest option: ₹68,000</strong> (intentionally incorrect conclusion)</p><table><caption>Raw fictional quotes</caption><thead><tr><th scope="col">Branch</th><th scope="col">Price</th><th scope="col">Stay</th><th scope="col">Extra night</th></tr></thead><tbody><tr><th scope="row">Example Lake Branch</th><td>₹68,000</td><td>1 night</td><td>Unknown</td></tr><tr><th scope="row">Example Hill Branch</th><td>₹74,000</td><td>2 nights</td><td>Included</td></tr></tbody></table>
+</div></div></section>
+<section class="correct" aria-labelledby="after"><h2 id="after">After: compare on equal terms</h2>
+<p class="notice"><strong>Different stay lengths.</strong> Ask Lake Branch for the cost of a second night before comparing.</p>
+<section class="pair" aria-labelledby="lake"><h3 id="lake">Example Lake Branch · admissions and day care</h3><dl><div><dt>Written estimate</dt><dd class="money">₹68,000</dd></div><div><dt>Stay included</dt><dd>1 night</dd></div><div><dt>Second night</dt><dd>Price not provided</dd></div></dl></section>
+<section class="pair" aria-labelledby="hill"><h3 id="hill">Example Hill Branch</h3><dl><div><dt>Written estimate</dt><dd class="money">₹74,000</dd></div><div><dt>Stay included</dt><dd>2 nights</dd></div></dl></section>
+<details><summary>Why we don’t show a cheapest quote</summary><p>If a second night costs ₹8,000 in this fictional scenario, the first quote becomes ₹76,000. Confirm room and package inclusions in writing before deciding.</p></details>
+<a class="action" href="#questions">See what to ask the hospital</a>
+<section id="questions" class="guide"><h3>Questions for the billing desk</h3><ul><li>What is the room category?</li><li>How much is an extra night?</li><li>What does the package exclude?</li></ul></section>
+</section></div></section></main></body></html>

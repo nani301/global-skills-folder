@@ -1,0 +1,13 @@
+# Mobile verification and acceptance
+
+1. **Rendered matrix, web:** 320/360/390/430 CSS px portrait, 768 tablet, one project desktop width, and a short landscape viewport. Use existing breakpoints too. Test real content and a long fixture. Verify on a slow load if a critical action depends on bundle, font, API or image. See [Playwright emulation](https://playwright.dev/docs/emulation). Browser emulation is not a physical phone.
+2. **Access:** keyboard-only task completion, visible focus, no sticky obstruction, zoom/resize, WCAG text spacing overrides, target size including any exceptions, contrast, reduced motion where applicable, and names/states announced. Run existing axe or accessibility tools if available, then do manual checks. Add VoiceOver and TalkBack checks for key paths when possible.
+3. **States:** exercise empty, loading, stale/offline vs unavailable, error/retry, success, and safe keyboard behavior. For forms, check typed values survive failures and focus moves appropriately. Verify touch alternatives to hover and drag. Capture screenshot only with authorized fixtures; do not upload private data to third-party comparison tools.
+4. **Measure:** for page performance do repeated comparable lab tests on a mobile profile if available. Label which is lab and which is field. Don't claim field Core Web Vitals improvement without measured field data.
+5. **Evidence:** per check record revision, route, browser/device, viewport, input state, reproduction, expected, observed, pass/fail/not run, and screenshot or trace path. Compare Figma and browser only with the same content, frame, theme, type assets and state. Flag a major mismatch by task impact before style-only differences.
+6. **Pass bar:** top task works on the smallest supported view without sideways page scroll; controls are comfortably tappable and reachable; essential text, errors, and disclosures visible; keyboard paths work; normal and failure flows remain correct; desktop has no regression. The bundled demo is a training fixture, not a claim about the user's repo.
+
+## Primary references
+- W3C [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [target sizing](https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html), [reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html), and [text spacing](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html).
+- [WAI-ARIA dialog pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) and [web.dev viewport units](https://web.dev/articles/viewport-units).
+- [Playwright device emulation](https://playwright.dev/docs/emulation). [GOV.UK summary list](https://design-system.service.gov.uk/components/summary-list/).

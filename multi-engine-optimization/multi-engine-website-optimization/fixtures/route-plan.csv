@@ -1,0 +1,4 @@
+route,audience_intent,evidence,primary_action,index_policy,owner
+/estimate-guide,"Family comparing written estimates","Fictional same-branch example; no current quotes","Identify missing quote scope",index_if_approved,Content
+/practice,"Returning user with synthetic record","Owner session and fictional case only","Restore demo case",authenticated,Engineering
+/discontinued,"Visitor following old link","No equivalent route","Return to guide",not_found,Engineering

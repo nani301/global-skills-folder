@@ -1,0 +1,11 @@
+# Worked examples
+
+**HospitalDekho, emergency.** Avoid a large branding hero, a carousel, or asking families to search before seeing emergency help. Put the direct action in initial HTML, with a short location cue and visibly secondary actions below it. Do not add a simulated “beds available” badge. In the offline case, distinguish a saved public guide from current availability; an uncached offline visit has different guarantees. Verify no-JS, phone-width, 200% rescale, and that `tel:` links are present without actually placing a call. The bundled demo uses a mock call-information link and shows an explicitly fictional planning case; it is not a live patient flow.
+
+**HospitalDekho, quote comparison.** A two-column desktop table squashed into 320px hides included nights and room category. On mobile bring the comparison basis and “different stay lengths” before a lower-looking price. Use a readably labeled summary per quote and keep access to an appropriate detailed table. A cheaper label requires comparable evidence. Test a long branch name, ₹ figures and unknown inclusions. Never collect real bills for testing.
+
+**Course signup.** Replace tiny inline fields and a fixed footer with stacked labels, a one-column layout, and an inline submit action past the terms. Test invalid input, focus/scroll to error, retry without losing field values, and completion with a software keyboard open.
+
+**Checkout or enterprise table.** Preserve currency, units, headers and selection capabilities. At phone width make a single order a summary list, but keep an accessible region-level scroll for a dense, genuinely two-dimensional comparison. Review the [GOV.UK summary list](https://design-system.service.gov.uk/components/summary-list/) for hierarchy, not branding. Keep price and delivery conditions readable before the commitment.
+
+**Typography regression.** A translated button wraps to two or three lines on 320px. Grow the control with minimum height and padding, not a fixed height or ellipsis. If a page suddenly feels noisy, group related fields and increase text hierarchy before adding more accent text or shrinking body copy. Verify actual strings and native-speaker review when wording is consequential.

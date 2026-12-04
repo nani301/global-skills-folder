@@ -1,0 +1,25 @@
+{
+  "origin": "https://example.com",
+  "sitemap": "sitemap.xml",
+  "routes": [
+    {
+      "url": "https://example.com/estimate-guide",
+      "status": 200,
+      "policy": "index",
+      "html": "estimate.html",
+      "headers": {}
+    },
+    {
+      "url": "https://example.com/practice",
+      "status": 401,
+      "policy": "auth",
+      "headers": {}
+    },
+    {
+      "url": "https://example.com/discontinued",
+      "status": 404,
+      "policy": "gone",
+      "headers": {}
+    }
+  ]
+}

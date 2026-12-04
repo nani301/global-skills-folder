@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Original Web Design · Before and After</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7f3;color:#202721;font:1rem/1.55 system-ui,sans-serif}
+main{max-width:1120px;margin:auto;padding:clamp(16px,4vw,48px)}h1,h2,h3,p{margin:0}h1{font:700 clamp(2.4rem,6vw,4.2rem)/1.05 Georgia,serif;letter-spacing:-.04em;margin:.4rem 0 1rem}.lede{max-width:65ch;color:#38463c}.intro{padding-bottom:30px;border-bottom:1px solid #b9c6bb;margin-bottom:24px}
+.phase{font-size:.85rem;letter-spacing:.09em;text-transform:uppercase;font-weight:700}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+figure{margin:0;min-width:0}.frame{min-height:460px;border:1px solid #bbb;border-radius:12px;overflow:hidden}
+figcaption{margin-top:9px;font-size:.93rem}.bad{padding:22px;color:#fff;background-color:#291568;background-image:linear-gradient(90deg,#ffffff19 1px,transparent 1px),linear-gradient(#ffffff19 1px, transparent 1px),linear-gradient(130deg,#491680,#39216f 48%,#244e9b);background-size:22px 22px,22px 22px,cover}
+.bad h2{font-size:clamp(1.55rem,3vw,2rem);line-height:1.13;margin:14px 0}.bad p{color:#fff}
+.pills{display:flex;flex-wrap:wrap;gap:5px}.pills span{border:1px solid #d9beff;padding:3px 9px;border-radius:99px;font-size:.73rem;font-weight:700;background:#201247}
+.chrome{border:1px solid #c9bbf1;border-radius:10px;background:#221644;margin-top:17px;padding:12px}.dots{display:flex;gap:5px;padding-bottom:8px;border-bottom:1px solid #76659c}.dots i{width:8px;height:8px;border-radius:100%;background:#ee9297}.dots i:nth-child(2){background:#efcb78}.dots i:nth-child(3){background:#94e5ab}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.tiles div{border:1px solid #8e75c7;border-radius:8px;padding:8px;box-shadow:0 5px 12px #07001980}.tiles div:nth-child(2){position:relative;top:-3px}
+.bad .fakebutton{display:inline-block;margin:17px 0 5px;background:#fff;color:#311867;border-radius:99px;padding:8px 15px;font-weight:700}
+.good{background:#fffcf5;padding:22px;color:#18271c}.good h2{font:700 clamp(1.65rem,3vw,2.45rem)/1.12 Georgia,serif;letter-spacing:-.025em;margin:16px 0 9px}
+.good .service{font-weight:800;letter-spacing:.01em;display:flex;gap:8px;align-items:center}.brand{width:24px;height:24px;color:#254b36}.good p{color:#37473d}
+.good .status{border-left:3px solid #976227;background:#f5ecda;color:#352617;padding:9px 11px;margin:13px 0}
+table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums;text-align:left;margin-top:16px}th,td{padding:7px 4px;border-bottom:1px solid #ced6ca;vertical-align:top}thead th{font-weight:700}
+.good a{display:inline-flex;align-items:center;min-height:48px;padding:7px 12px;border-radius:4px;background:#254b36;color:#fff;font-weight:700;text-decoration:none;margin:14px 0 4px}a:focus-visible,summary:focus-visible{outline:3px solid #984300;outline-offset:3px}
+.notes{margin:30px 0 0}.notes h2{font:700 1.6rem Georgia,serif;margin-bottom:8px}.notes li{margin-bottom:6px}details{margin-top:20px;padding:12px;border-top:1px solid #bbc4ba}summary{cursor:pointer;font-weight:680}
+@media(max-width:760px){.pair{grid-template-columns:1fr}.frame{min-height:0}figcaption{margin-bottom:12px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+<main><header class="intro"><p class="phase">Agent skill · Original visual fixture</p><h1>Same task. Better judgment.</h1><p class="lede">Two original, fictional versions of a Hyderabad hospital estimate comparison. The second earns clarity by changing the order and quality of information, not just the palette.</p></header>
+<div class="pair">
+<figure><div class="frame bad" aria-label="Deliberately generic example">
+<div class="pills"><span>AI-powered</span><span>Trusted</span><span>Real-time</span><span>Next-gen</span><span>Early access</span></div>
+<h2>Unlock effortless healthcare savings</h2><p>Smarter decisions, seamless journeys, and total clarity in one place.</p>
+<div class="chrome"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="tiles"><div>✦ Smart insights</div><div>⚡ Fast results</div><div>◇ Trusted care</div></div></div>
+<span class="fakebutton">Get started</span><p><small>No credit card · No commitment · Cancel anytime</small></p>
+</div><figcaption><strong>Before:</strong> This is a fictional anti-example. It has no functionality or verified claims.</figcaption></figure>
+<figure><div class="frame good" aria-label="Task-oriented example">
+<div class="service"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M5 3h10l4 4v14H5z M9 10h6m-6 4h6m-6 4h4"/></svg>HospitalDekho · fictional sample</div>
+<h2>Compare two hospital estimates</h2><p>Start with what each hospital put in writing.</p>
+<table aria-label="Fictional hospital estimates"><thead><tr><th scope="col">Quote</th><th scope="col">Total</th><th scope="col">Nights</th></tr></thead><tbody><tr><th scope="row">Hospital A</th><td>₹68,000</td><td>1</td></tr><tr><th scope="row">Hospital B</th><td>₹74,000</td><td>2</td></tr></tbody></table>
+<p class="status"><strong>Different stays.</strong> Ask Hospital A for the rate for a second night before comparing totals.</p>
+<a href="#next">See what to ask the billing desk</a>
+</div><figcaption><strong>After:</strong> The next action follows from evidence; no fabricated savings or badges.</figcaption></figure>
+</div>
+<section class="notes" aria-labelledby="notes"><h2 id="notes">What changed</h2><ol>
+<li>Stable surface and purposeful accent instead of gradient glow under content.</li><li>One meaningful status in context instead of advertising pills.</li><li>An actual task representation instead of artificial desktop chrome.</li><li>One quiet decorative mark, with the action stated in text.</li><li>Aligned comparison rows in place of decorative floating cards.</li><li>Whitespace and meaningful table rules instead of a background grid.</li><li>Specific inputs and next step instead of slogans and invented reassurance.</li>
+</ol><details id="next" open><summary>What to ask the billing desk</summary><p>“Can you send a written estimate for two nights in the same room type and list what’s included or excluded?” This fixture neither submits information nor makes calls.</p></details></section>
+</main></html>

@@ -1,0 +1,253 @@
+{
+  "skills": {
+    "a11y-debugging": {
+      "commit": "dff6128a7aca57ad2b8655285adeacd00a1b4d5f",
+      "computedHash": "33fb461ea10c82386a187c6ee18baf99dd09b0edf2df4a91adf3649df2b27458",
+      "installMode": "copy",
+      "skillPath": "skills/a11y-debugging/SKILL.md",
+      "source": "ChromeDevTools/chrome-devtools-mcp",
+      "sourceType": "github"
+    },
+    "agent-browser": {
+      "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+      "computedHash": "a0dfac7503f69bcf529b2660fc79964064c4f179eb65695904ddc45fc0d99d20",
+      "installMode": "copy",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
+    },
+    "audit-accessibility-figma": {
+      "commit": "79bda1e76044d1e9d9b60bb211507e64833af92b",
+      "computedHash": "b210ae5336117d67f64a44b1fff49643480dc09ca45100d6fc17905a84094f2b",
+      "installMode": "copy",
+      "skillPath": "skills/audit-accessibility-figma/SKILL.md",
+      "source": "southleft/skills-for-figma",
+      "sourceType": "github"
+    },
+    "caveman": {
+      "commit": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab",
+      "computedHash": "b51af74aacdadbc3c2d6bb79f05db58dc521854b87f7ffabd48faf286a81ed31",
+      "installMode": "copy",
+      "skillPath": "skills/caveman/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "code-review": {
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "computedHash": "ce86b40a3d1648a0018b712f0c70704e6c2316b2a9b9e915ab116916a31273dc",
+      "installMode": "copy",
+      "skillPath": "skills/engineering/code-review/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "diagnosing-bugs": {
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "computedHash": "87c78ae966e591f9ceb177789cc5cc9de69277cd26679ffd36ca5300f430d513",
+      "installMode": "copy",
+      "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "don-norman-principles-audit": {
+      "commit": "ac3023830834f9c7c181649f31fbfd48c91837d3",
+      "computedHash": "2bcd18f94c42dfbe7829ca456b9a9f041029d5a3e7dc96c7740a5f69fec50005",
+      "installMode": "copy",
+      "skillPath": "skills/don-norman-principles-audit/SKILL.md",
+      "source": "mastepanoski/claude-skills",
+      "sourceType": "github"
+    },
+    "enhance-prompt": {
+      "commit": "74b8bcf98757c27ba6038f08e79ce5c901c11f71",
+      "computedHash": "db82ccce387dbe18310325d77e66d72f2d64948838dfb456103d558c58c62dbb",
+      "installMode": "copy",
+      "skillPath": "plugins/stitch-utilities/skills/enhance-prompt/SKILL.md",
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
+    },
+    "find-skills": {
+      "commit": "e7fd0e9e52f029fe87729d8185cb8caf7049f678",
+      "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f",
+      "installMode": "copy",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "frontend-design": {
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "installMode": "copy",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "gemini-frontend-design": {
+      "commit": "6a5e364114af46a31afd64f833a41e3d83271da6",
+      "computedHash": "9a0cfd9094b4e4c762c4a218b0da34178453004bbf350baef81f3f31800dfd36",
+      "installMode": "copy",
+      "skillPath": "skills/gemini-frontend-design/SKILL.md",
+      "source": "google-gemini/demolab",
+      "sourceType": "github"
+    },
+    "grill-me": {
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9",
+      "installMode": "copy",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "karpathy-guidelines": {
+      "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+      "computedHash": "e64131803b0a34b8c39afc11338a74f8305cf8f69f750620bdf6cb38f6865c52",
+      "installMode": "copy",
+      "skillPath": "skills/karpathy-guidelines/SKILL.md",
+      "source": "multica-ai/andrej-karpathy-skills",
+      "sourceType": "github"
+    },
+    "lint-design-figma": {
+      "commit": "79bda1e76044d1e9d9b60bb211507e64833af92b",
+      "computedHash": "4c25333db9e879588721a6cf8b53795a6da2db8c00e091c2bd434d5efeb9d8f4",
+      "installMode": "copy",
+      "skillPath": "skills/lint-design-figma/SKILL.md",
+      "source": "southleft/skills-for-figma",
+      "sourceType": "github"
+    },
+    "material-design-3-ui": {
+      "commit": "82783f76de4a5b08a60421cae935cf8de7ca1ee8",
+      "computedHash": "5627ed1ae4bf90b21b3a426dc413696599902b4825d6332994ec0241988ddf15",
+      "installMode": "copy",
+      "skillPath": "SKILL.md",
+      "source": "skydashnet/material-design-3-ui-skill",
+      "sourceType": "github"
+    },
+    "modern-web-guidance": {
+      "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "computedHash": "3bbe99737af239ef4acf33763f7cdf2c9695a0f9a46d07597908a264708d7002",
+      "installMode": "copy",
+      "skillPath": "skills/modern-web-guidance/SKILL.md",
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github"
+    },
+    "nielsen-heuristics-audit": {
+      "commit": "ac3023830834f9c7c181649f31fbfd48c91837d3",
+      "computedHash": "fb1d7ee4affd82d50e461abd9b5786670b8392582fd5f1a015735f6fccc3edd8",
+      "installMode": "copy",
+      "skillPath": "skills/nielsen-heuristics-audit/SKILL.md",
+      "source": "mastepanoski/claude-skills",
+      "sourceType": "github"
+    },
+    "reverse-engineer-anything": {
+      "commit": "0c7ebd68c4818a55cdd013ac73ccd9b41e141e07",
+      "computedHash": "0780ccb3c92d029cc075a38fcae7ec7c99e499466e12a62115137276e18d720f",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/reverse-engineer-anything/SKILL.md",
+      "source": "morluto/rea",
+      "sourceType": "github"
+    },
+    "scan-code-accessibility-figma": {
+      "commit": "79bda1e76044d1e9d9b60bb211507e64833af92b",
+      "computedHash": "73026ab04fb68f8f65316a743623a9a44585f54ac432331bfeb18326f910126f",
+      "installMode": "copy",
+      "skillPath": "skills/scan-code-accessibility-figma/SKILL.md",
+      "source": "southleft/skills-for-figma",
+      "sourceType": "github"
+    },
+    "stitch::extract-design-md": {
+      "commit": "74b8bcf98757c27ba6038f08e79ce5c901c11f71",
+      "computedHash": "da57a504f839ef151ba779642a3cc5620ff03f087e077ee33f01f602d9ae1353",
+      "installMode": "copy",
+      "skillPath": "plugins/stitch-design/skills/extract-design-md/SKILL.md",
+      "source": "google-labs-code/stitch-skills",
+      "sourceType": "github"
+    },
+    "supabase-postgres-best-practices": {
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "computedHash": "3eb972c2d7c818e544e35cc33ea8d7147d4d78ae08142ef40037b0fbac7a2505",
+      "installMode": "copy",
+      "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
+      "source": "supabase/agent-skills",
+      "sourceType": "github"
+    },
+    "systematic-debugging": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "computedHash": "79ff0583175346e39431b0dc713b223edd1bd7a7ea2b6c8b78b2fb9a3fed6782",
+      "installMode": "copy",
+      "skillPath": "skills/systematic-debugging/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
+    "tdd": {
+      "commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "computedHash": "e3e0f78ff1c2d52ffefa0378baa1e80e129d359288cf9a56f4e59afcd2aac86c",
+      "installMode": "copy",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "ui-design-review": {
+      "commit": "ac3023830834f9c7c181649f31fbfd48c91837d3",
+      "computedHash": "7e0c92b137cbcca16a15adb6a727b13ded8aa11cacaa8ab021af4becff2f4915",
+      "installMode": "copy",
+      "skillPath": "skills/ui-design-review/SKILL.md",
+      "source": "mastepanoski/claude-skills",
+      "sourceType": "github"
+    },
+    "unslop": {
+      "commit": "620163eedb3529d9cd23a3994ed8d287d06f760d",
+      "computedHash": "34b16270083f9892424a0b41dec4d5f25a73709c9cffa7702e57c723000e6df5",
+      "installMode": "copy",
+      "skillPath": "skills/unslop/SKILL.md",
+      "source": "heydamir/unslop",
+      "sourceType": "github"
+    },
+    "ux-audit-rethink": {
+      "commit": "ac3023830834f9c7c181649f31fbfd48c91837d3",
+      "computedHash": "781ce3c701ce9de81e339913e033748416c712f0e3d3bc8f49decd0bb0b013ef",
+      "installMode": "copy",
+      "skillPath": "skills/ux-audit-rethink/SKILL.md",
+      "source": "mastepanoski/claude-skills",
+      "sourceType": "github"
+    },
+    "vercel-react-best-practices": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "computedHash": "7991ed4fbecdac23f47c1a40c243e00a212a9e7f3604db93959b3ae11dffe299",
+      "installMode": "copy",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "verification-before-completion": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "computedHash": "09b0e3a4689c1c38a3b8fc6ef57a1d4165aa33c0013d546dbde9dd348941a319",
+      "installMode": "copy",
+      "skillPath": "skills/verification-before-completion/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    },
+    "wcag-accessibility-audit": {
+      "commit": "ac3023830834f9c7c181649f31fbfd48c91837d3",
+      "computedHash": "2f0683dcb123313bf6ff6a26d2fe87e3c7d3a1d08f2df8be15cb7cddf5ea778e",
+      "installMode": "copy",
+      "skillPath": "skills/wcag-accessibility-audit/SKILL.md",
+      "source": "mastepanoski/claude-skills",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "installMode": "copy",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "writing-plans": {
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "computedHash": "ef082ddb5354d736059397133b3682e8a0c85c57906affe47c9da354cbb7c91e",
+      "installMode": "copy",
+      "skillPath": "skills/writing-plans/SKILL.md",
+      "source": "obra/superpowers",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
