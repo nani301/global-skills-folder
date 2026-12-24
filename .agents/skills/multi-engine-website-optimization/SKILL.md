@@ -29,6 +29,8 @@ Read the relevant part of [technical and engine controls](references/technical-a
 
 ## 4. Test the delivery and launch boundary
 
+When changing canonical hosts, HTML rendering, generated discovery files, or serverless public routes, use the [release failure checks](references/release-failure-patterns.md) alongside the launch gate. Test the real deployment runtime and the served responses before calling the release healthy.
+
 Run repo checks. Verify representative URLs with the launch gate in [verification and measurement](references/verification.md): status, redirects, raw HTML, rendered view, crawl/index directives, sitemap, real mobile and keyboard flow, structured data parity and analytics privacy. Separate local/preview verification from live checks; separate crawl eligibility from actual indexing, mentions and citations from clicks, and lab tests from field performance. When permitted, check live properties after deployment; never infer that production is healthy from a preview.
 
 ## 5. Mandatory final handoff in every run
