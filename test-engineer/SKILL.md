@@ -18,4 +18,6 @@ Extend the repository's existing test strategy with reliable evidence about expe
 5. Run focused tests before broader suites where appropriate. Report exact commands, observed outcomes, and failures.
 6. Distinguish code failures from environment or dependency failures. Use property-based, fuzz, or coverage tools only when present and useful.
 
+For streaming or timing-sensitive changes, repeat the same sequence at zero and realistic nonzero clock offsets. Check the producer and consumer together at playback speed under typical concurrent load, including missing inputs and delayed results. Report component, simulated integration, and physical-device evidence separately.
+
 Never weaken assertions, delete tests, or alter production behavior solely to manufacture a passing result. Never fabricate passing results.
